@@ -307,4 +307,4 @@ MacroGamer is provided for **educational purposes**. Unauthorized distribution, 
 
 MacroGamer™ is a trademark of ITOADY INC. All rights reserved.
 
-**COPYRIGHT © 2007–2026 : ITOADY INC. ALL RIGHTS RESERVED.**¿
+**COPYRIGHT © 2007–2026 : ITOADY INC. ALL RIGHTS RESERVED.**
