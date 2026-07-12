@@ -279,7 +279,6 @@ Add an exclusion for the MacroGamer directory in your antivirus software before 
 
 **Development & Design:**
 - Toady — Original concept, architecture, and implementation
-- Fox — UI redesign and PySide6 migration
 
 **Official Repository:** [github.com/Toadys/MacroGamer-3.0](https://github.com/Toadys/MacroGamer-3.0)
 
